@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a first-year student at the Academy of Technology, Adisaptagram, pursuing my passion as an aspiring Software Engineer and Web Developer. <br>My technical toolkit includes Python, Java, HTML, CSS, JavaScript, and React, and I am currently expanding my<br> backend capabilities by learning Node.js.<br>I am a proactive learner who enjoys staying updated with the latest industry trends. <br>Beyond coding, I am a strong communicator and team player, qualities I believe are essential for building impactful software.<br> I am eager to contribute my technical skills and enthusiasm to a professional team while further refining my development expertise.
+I am a second-year student at the Academy of Technology, Adisaptagram, pursuing my passion as an aspiring Software Engineer and Web Developer. <br>My technical toolkit includes Python, Java, HTML, CSS, JavaScript, and React, and I am currently expanding my<br> backend capabilities by learning Node.js.<br>I am a proactive learner who enjoys staying updated with the latest industry trends. <br>Beyond coding, I am a strong communicator and team player, qualities I believe are essential for building impactful software.<br> I am eager to contribute my technical skills and enthusiasm to a professional team while further refining my development expertise.
 
 
 ## 🌐 Socials:
